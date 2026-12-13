@@ -11,9 +11,9 @@ class Day8 : Day(8) {
             inputList.map { Point(it.split(',')[0].toInt(), it.split(',')[1].toInt(), it.split(',')[2].toInt()) }
 
         val distanceMap = mutableMapOf<Double, Pair<Point, Point>>()
-        for (i in 0 until junctionBoxes.size) {
+        for ((i, element) in junctionBoxes.withIndex()) {
             for (j in i + 1 until junctionBoxes.size) {
-                val a = junctionBoxes[i];
+                val a = element;
                 val b = junctionBoxes[j];
 
                 distanceMap[a.distanceTo(b)] = Pair(a, b)

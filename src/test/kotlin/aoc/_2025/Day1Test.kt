@@ -8,10 +8,10 @@ class Day1Test : FunSpec({
     val day = Day1()
 
     test("testPartOne") {
-        day.partOne().shouldBe(TODO("Set value from example 1"))
+        day.partOne().shouldBe(3)
     }
 
     test("testPartTwo") {
-        day.partTwo().shouldBe(TODO("Set value from example 2"))
+        day.partTwo().shouldBe(6)
     }
 })
